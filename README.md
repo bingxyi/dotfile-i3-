@@ -3,7 +3,7 @@
 > Personal configurations for my Linux environment, including **i3wm**, **Neovim**, **Rofi**, **Zsh**, and more.  
 This repository serves as a backup and also to make it easier to replicate the setup on other machines.
 
-> I made this repository mainly to transfer configs from one system to another. Currently using it on Kali Linux (it sucks).  
+> I made this repository mainly to transfer configs from one system to another. 
 
 ---
 
